@@ -1,6 +1,6 @@
 #include<bits/stdc++.h>
 using namespace std;
 int main(){
-    cout<<"first git commit";
+    cout<<"first commit";
     return 0;
 }
